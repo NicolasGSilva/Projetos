@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <h1>Contador de palavras e caracteres</h1>
+            <p>Digite ou cole o texto na área destacada abaixo para o resultado das informações.</p>
+        </header>
+        <section id="contador">
+            <div class="status-item">
+                <span id="contador-palavras" class="letras-quantidade">0</span>
+                <span class="status-tela">Palavras</span>
+            </div>
+            <div class="status-item">
+                <span id="contador-caracteres" class="letras-quantidade">0</span>
+                <span class="status-tela">Caracteres</span>
+            </div>
+            <div class="status-item">
+                <span id="contador-espacos" class="letras-quantidade">0</span>
+                <span class="status-tela">Espaços</span>
+            </div>
+            <div class="status-item">
+                <span id="contador-linhas" class="letras-quantidade">0</span>
+                <span class="status-tela">Linhas</span>
+            </div>
+        </section>
+        <div id="area-comandos">
+            <textarea id="comandos-texto" placeholder="Digite ou cole o texto aqui..." autofocus></textarea>
+        </div>
+        <div id="controles">
+            <span id="tempo-leitura" class="tempo-leitura">Tempo de leitura: <span id="tempo">0 minutos</span></span>
+            <div id="botoes">
+                <button id="botao-copiar" class="botao botao-secundario">Copiar Texto</button>
+                <button id="botao-limpar" class="botao botao-apagar">Apagar Texto</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
